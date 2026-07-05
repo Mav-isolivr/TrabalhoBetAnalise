@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise do Impacto das Bets no Brasil</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/Bet_Analise/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ===== NAVBAR ===== -->
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon">B</span>
+                Análise do Impacto das Bets no Brasil
+            </a>
+            <ul class="nav-links">
+                <li><a href="#ascensao" class="active">Ascensão</a></li>
+                <li><a href="#linha-tempo">Linha do Tempo</a></li>
+                <li><a href="#impacto-social">Impacto Social</a></li>
+                <li><a href="#lucro-casas">Lucro das Casas</a></li>
+                <li><a href="#comparativo-final">Comparativo</a></li>
+                <li><a href="#impactos">Impactos</a></li>
+            </ul>
+        </nav>
+        
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="hero-badge">Análise de Dados 2026</div>
+            <h1>Decifrando a <span class="highlight">Corrida do Ouro</span> das Bets</h1>
+            <p>
+                Uma análise profunda sobre como as apostas digitais transformaram o cenário econômico brasileiro. 
+                Do marketing agressivo aos dados oficiais por trás de cada página.
+            </p>
+            <div class="hero-buttons">
+                <a href="#linha-tempo" class="btn btn-primary">
+                    <span class="icon"></span> Ver dados
+                </a>
+                <a href="#impactos" class="btn btn-secondary">Entender impactos</a>
+            </div>
+        </section>
+        
+        <!-- ===== ESCOLHA SUA NARRATIVA ===== -->
+        <div class="section-label-wrapper">
+            <div class="section-label">Escolha sua Narrativa</div>
+        </div>
+        <h2 class="section-title">Os dois lados da <span class="highlight">transformação</span></h2>
+        <p class="section-sub">
+            Acompanhe as duas perspectivas fundamentais desta transformação digital: dados oficiais e impactos reais.
+        </p>
+        
+        <div class="narrativas-grid">
+            <div class="narrativa-card animate-in delay-1">
+                <div class="icon-wrapper">
+                    <div class="icon"><span class="bar"></span></div>
+                </div>
+                <h3>Ascensão & Timeline</h3>
+                <p>
+                    O crescimento exponencial das bets no Brasil. Acompanhe a evolução desde 2018 até a saturação do mercado.
+                </p>
+                <a href="#linha-tempo" class="link">Ver dados</a>
+            </div>
+            
+            <div class="narrativa-card animate-in delay-2">
+                <div class="icon-wrapper">
+                    <div class="icon"></div>
+                </div>
+                <h3>Impactos & Realidade</h3>
+                <p>
+                    Para além dos números. O impacto na arrecadação, saúde mental e as novas dinâmicas sociais criadas pelas bets.
+                </p>
+                <a href="#impacto-social" class="link">Ver impactos</a>
+            </div>
+            
+            <div class="narrativa-card animate-in delay-3">
+                <div class="icon-wrapper">
+                    <div class="icon"></div>
+                </div>
+                <h3>Nossa Missão & Método</h3>
+                <p>
+                    Utilizamos ferramentas de ponta para filtrar o ruído do marketing e enxergar a realidade crua dos dados.
+                </p>
+                <a href="#missao" class="link">Ver método</a>
+            </div>
+        </div>
+        
+        <!-- ===== SEÇÃO: ASCENSÃO ===== -->
+        <section id="ascensao" class="graficos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Dados Oficiais</div>
+            </div>
+            <h2 class="section-title">A <span class="highlight">ascensão</span> das apostas no Brasil</h2>
+            <p class="section-sub">
+                Dados da Receita Federal mostram o impacto da regulamentação no setor de apostas
+            </p>
+            
+            <!-- GRÁFICO 1: Arrecadação -->
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>📈 Arrecadação Federal - Segmento de Apostas</h3>
+                    <div class="grafico-legenda">
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: rgba(124, 58, 237, 0.4);"></span>
+                            Fev/2025
+                        </span>
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: #7c3aed;"></span>
+                            Fev/2026
+                        </span>
+                    </div>
+                </div>
+                <div class="grafico-wrapper">
+                    <canvas id="graficoArrecadacao"></canvas>
+                </div>
+                <div class="grafico-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Crescimento</span>
+                        <span class="stat-value destaque" id="crescimentoValue">+47,08%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Arrecadação 2025</span>
+                        <span class="stat-value" id="valor2025">R$ 701 M</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Arrecadação 2026</span>
+                        <span class="stat-value" id="valor2026">R$ 1,03 Bi</span>
+                    </div>
+                </div>
+                <div class="fonte">
+                    Fonte: Receita Federal do Brasil | Arrecadação de Receitas Federais (Fev/2026)
+                </div>
+            </div>
+            
+            <!-- GRÁFICO 2: Bet365 -->
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>🇧🇷 Bet365 - Impacto da Regulamentação Brasileira</h3>
+                    <div class="grafico-legenda">
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: rgba(124, 58, 237, 0.8);"></span>
+                            Investimento no Brasil
+                        </span>
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: rgba(168, 85, 247, 0.6);"></span>
+                            Regulamentação
+                        </span>
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: #ffd700;"></span>
+                            Expansão Mercado
+                        </span>
+                    </div>
+                </div>
+                <div class="bet365-wrapper">
+                    <div class="bet365-grafico">
+                        <canvas id="graficoBet365"></canvas>
+                    </div>
+                    <div class="bet365-info">
+                        <div class="info-card" style="border-color: rgba(124, 58, 237, 0.3);">
+                            <span class="info-numero">£ 350 Mi</span>
+                            <span class="info-label">Investimento total no Brasil</span>
+                        </div>
+                        <div class="info-card" style="border-color: rgba(168, 85, 247, 0.3);">
+                            <span class="info-numero" style="color: #a78bfa;">£ 200 Mi</span>
+                            <span class="info-label">Custos com regulamentação</span>
+                        </div>
+                        <div class="info-card" style="border-color: rgba(255, 215, 0, 0.3);">
+                            <span class="info-numero" style="color: #ffd700;">£ 150 Mi</span>
+                            <span class="info-label">Expansão e marketing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="fonte">
+                    Fonte: iGaming Business / EGR Global | Dados de 2025
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SEÇÃO: LINHA DO TEMPO ===== -->
+        <section id="linha-tempo" class="graficos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Linha do Tempo</div>
+            </div>
+            <h2 class="section-title">A <span class="highlight">ascensão</span> das Bets no Brasil</h2>
+            <p class="section-sub">
+                Da legalização em 2018 à regulamentação em 2024 - o crescimento exponencial do mercado
+            </p>
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>📅 Evolução do Mercado de Apostas (2018-2026)</h3>
+                </div>
+                <div class="grafico-wrapper">
+                    <canvas id="graficoLinhaTempo"></canvas>
+                </div>
+                <div class="fonte">
+                    Fonte: BBC News Brasil, Regulus Partners, Secretaria de Prêmios e Apostas (SPA)
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SEÇÃO: IMPACTO SOCIAL ===== -->
+        <section id="impacto-social" class="graficos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Impacto Social</div>
+            </div>
+            <h2 class="section-title">O <span class="highlight">lado humano</span> das apostas</h2>
+            <p class="section-sub">
+                Como as bets afetam a vida dos brasileiros, especialmente as classes mais vulneráveis
+            </p>
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>👥 Perfil dos Apostadores no Brasil</h3>
+                    <div class="grafico-legenda">
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: rgba(124, 58, 237, 0.7);"></span>
+                            Quantidade (milhões)
+                        </span>
+                        <span class="legenda-item">
+                            <span class="legenda-cor" style="background: rgba(255, 215, 0, 0.6);"></span>
+                            Gasto Médio (R$)
+                        </span>
+                    </div>
+                </div>
+                <div class="grafico-wrapper">
+                    <canvas id="graficoPerfilApostadores"></canvas>
+                </div>
+                <div class="fonte">
+                    Fonte: Banco Central do Brasil - Nota Técnica 513/2024-BCB/SECRE | Dados de Agosto/2024
+                </div>
+            </div>
+            <div class="impactos-grid" style="margin-top: 20px;">
+                <div class="impacto-item">
+                    <div class="numero">5 Mi</div>
+                    <div class="label">Beneficiários do Bolsa Família que apostam</div>
+                </div>
+                <div class="impacto-item">
+                    <div class="numero">R$ 3 Bi</div>
+                    <div class="label">Enviados às bets via PIX em Agosto/2024</div>
+                </div>
+                <div class="impacto-item">
+                    <div class="numero">70%</div>
+                    <div class="label">São chefes de família</div>
+                </div>
+                <div class="impacto-item">
+                    <div class="numero">65%</div>
+                    <div class="label">Favoráveis à proibição das bets</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SEÇÃO: LUCRO DAS CASAS ===== -->
+        <section id="lucro-casas" class="graficos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Lucro das Casas</div>
+            </div>
+            <h2 class="section-title">Quanto as <span class="highlight">bets lucram</span> no Brasil</h2>
+            <p class="section-sub">
+                Arrecadação das principais casas de apostas operando no país
+            </p>
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>💰 Arrecadação das Principais Casas (2025)</h3>
+                </div>
+                <div class="grafico-wrapper">
+                    <canvas id="graficoLucroCasas"></canvas>
+                </div>
+                <div class="fonte">
+                    Fonte: Regulus Partners, BBC News Brasil, Secretaria de Prêmios e Apostas (SPA)
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SEÇÃO: COMPARATIVO FINAL ===== -->
+        <section id="comparativo-final" class="graficos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Conclusão</div>
+            </div>
+            <h2 class="section-title">O <span class="highlight">comparativo</span> final</h2>
+            <p class="section-sub">
+                Quanto as casas arrecadam vs. quanto a população ganha
+            </p>
+            <div class="grafico-container">
+                <div class="grafico-header">
+                    <h3>⚖️ Bet365 vs Betano vs Ganhos da População</h3>
+                </div>
+                <div class="grafico-wrapper">
+                    <canvas id="graficoComparativoFinal"></canvas>
+                </div>
+                <div class="fonte">
+                    Fonte: Regulus Partners, BBC News Brasil, Banco Central
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== SEÇÃO: IMPACTOS ===== -->
+        <section id="impactos" class="impactos-section">
+            <div class="section-label-wrapper">
+                <div class="section-label">Números que Importam</div>
+            </div>
+            <h2 class="section-title"><span class="highlight">Impactos</span> da Regulamentação</h2>
+            <p class="section-sub">
+                Os dados que mostram como o Brasil está mudando sua relação com as apostas online
+            </p>
+            <div class="impactos-grid" id="impactosGrid">
+                <div class="impacto-item animate-in delay-1">
+                    <div class="numero">+47,08%</div>
+                    <div class="label">Crescimento da arrecadação em 1 ano (Fev/2025 → Fev/2026)</div>
+                </div>
+                <div class="impacto-item animate-in delay-2">
+                    <div class="numero">R$ 1,03 Bi</div>
+                    <div class="label">Arrecadação em fevereiro de 2026 (vs R$ 701M em 2025)</div>
+                </div>
+                <div class="impacto-item animate-in delay-3">
+                    <div class="numero">R$ 145 Mi</div>
+                    <div class="label">Bloqueados na Operação Conto da Sorte (Jun/2026)</div>
+                </div>
+                <div class="impacto-item animate-in delay-4">
+                    <div class="numero">15+</div>
+                    <div class="label">Empresas autorizadas pela SPA (Lista 13/05/2026)</div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <div>
+                <a href="#" class="logo-peq">
+                    <span class="mini-icon"></span>
+                    Análise do Impacto das Bets
+                </a>
+                <p class="copyright">© 2026 · Desenvolvido com dados oficiais</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Política de Dados</a>
+                <a href="#">Fontes</a>
+                <a href="#">Metodologia</a>
+                <a href="#">Contato</a>
+            </div>
+        </footer>
+    </div>
+    
+
+
+
+    
+<script>
+    // ========================================
+    // CARREGAR DADOS DO SERVIDOR (MANTIDO)
+    // ========================================
+    async function carregarDados() {
+        try {
+            console.log('🔄 Buscando dados do servidor...');
+            const response = await fetch('/dados');
+            
+            if (!response.ok) {
+                console.warn('⚠️ Servidor não respondeu, usando dados fallback');
+                return null;
+            }
+            
+            const dados = await response.json();
+            console.log('✅ Dados carregados do servidor:', dados);
+            return dados;
+        } catch (error) {
+            console.warn('⚠️ Erro ao buscar dados:', error);
+            return null;
+        }
+    }
+
+    // ========================================
+    // NAVEGAÇÃO
+    // ========================================
+    function setupNavegacao() {
+        var links = document.querySelectorAll('.nav-links a');
+        var sections = document.querySelectorAll('section[id]');
+        
+        function atualizarLinkAtivo() {
+            var scrollY = window.scrollY + 100;
+            var idEncontrado = null;
+            
+            sections.forEach(function(section) {
+                var top = section.offsetTop;
+                var bottom = top + section.offsetHeight;
+                var id = section.getAttribute('id');
+                if (scrollY >= top && scrollY < bottom) {
+                    idEncontrado = id;
+                }
+            });
+            
+            links.forEach(function(link) {
+                var href = link.getAttribute('href');
+                if (href === '#' + idEncontrado) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+        
+        links.forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                var href = this.getAttribute('href');
+                if (href && href.startsWith('#')) {
+                    e.preventDefault();
+                    links.forEach(function(l) { l.classList.remove('active'); });
+                    this.classList.add('active');
+                    var target = document.getElementById(href.substring(1));
+                    if (target) target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        window.addEventListener('scroll', atualizarLinkAtivo);
+        window.addEventListener('load', function() { setTimeout(atualizarLinkAtivo, 100); });
+    }
+
+    // ========================================
+    // GRÁFICO 1: ARRECADAÇÃO (USA DADOS DO SERVIDOR + FALLBACK)
+    // ========================================
+    function criarGraficoArrecadacao(dados) {
+        var canvas = document.getElementById('graficoArrecadacao');
+        if (!canvas) {
+            console.error('❌ Canvas graficoArrecadacao não encontrado!');
+            return;
+        }
+        
+        var ctx = canvas.getContext('2d');
+        
+        var meses = (dados && dados.arrecadacao && dados.arrecadacao.meses) || ['Fev/2025', 'Fev/2026'];
+        var valores = (dados && dados.arrecadacao && dados.arrecadacao.arrecadacao) || [701, 1031];
+        var crescimento = (dados && dados.arrecadacao && dados.arrecadacao.crescimento_percentual) || 47.08;
+
+        document.getElementById('crescimentoValue').textContent = '+' + crescimento.toFixed(2) + '%';
+        document.getElementById('valor2025').textContent = 'R$ ' + valores[0] + ' M';
+        document.getElementById('valor2026').textContent = 'R$ ' + (valores[1]/1000).toFixed(2) + ' Bi';
+
+        if (window.meuGraficoArrecadacao) {
+            window.meuGraficoArrecadacao.destroy();
+        }
+
+        window.meuGraficoArrecadacao = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: meses,
+                datasets: [{
+                    label: 'Arrecadação (R$ milhões)',
+                    data: valores,
+                    backgroundColor: ['rgba(124,58,237,0.5)', 'rgba(124,58,237,0.9)'],
+                    borderColor: ['#7c3aed', '#8b5cf6'],
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(255,255,255,0.05)' },
+                        ticks: {
+                            color: 'rgba(255,255,255,0.4)',
+                            callback: function(v) { return v >= 1000 ? 'R$ ' + (v/1000).toFixed(1) + ' Bi' : 'R$ ' + v + ' M'; }
+                        }
+                    },
+                    x: {
+                        grid: { color: 'rgba(255,255,255,0.05)' },
+                        ticks: { color: 'rgba(255,255,255,0.4)', font: { weight: '600' } }
+                    }
+                }
+            }
+        });
+        console.log('✅ Gráfico 1: Arrecadação criado');
+    }
+
+    // ========================================
+    // GRÁFICO 2: BET365 (USA DADOS DO SERVIDOR + FALLBACK)
+    // ========================================
+    function criarGraficoBet365(dados) {
+        var canvas = document.getElementById('graficoBet365');
+        if (!canvas) {
+            console.error('❌ Canvas graficoBet365 não encontrado!');
+            return;
+        }
+        
+        var ctx = canvas.getContext('2d');
+        
+        var categorias = (dados && dados.bet365 && dados.bet365.categorias) || ['Investimento no Brasil', 'Regulamentação', 'Expansão'];
+        var valores = (dados && dados.bet365 && dados.bet365.valores) || [350, 200, 150];
+        var total = valores.reduce(function(a, b) { return a + b; }, 0);
+
+        if (window.meuGraficoBet365) {
+            window.meuGraficoBet365.destroy();
+        }
+
+        window.meuGraficoBet365 = new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: categorias,
+                datasets: [{
+                    data: valores,
+                    backgroundColor: ['rgba(124,58,237,0.8)', 'rgba(168,85,247,0.6)', 'rgba(255,215,0,0.5)'],
+                    borderColor: ['#7c3aed', '#a855f7', '#ffd700'],
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '55%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: 'rgba(255,255,255,0.5)', font: { size: 11 }, padding: 15, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: 'rgba(10,6,18,0.9)',
+                        titleColor: '#a78bfa',
+                        bodyColor: '#ffffff',
+                        borderColor: 'rgba(124,58,237,0.3)',
+                        borderWidth: 1,
+                        cornerRadius: 10,
+                        padding: 12,
+                        callbacks: {
+                            label: function(context) {
+                                var valor = context.parsed;
+                                var pct = ((valor / total) * 100).toFixed(1);
+                                return context.label + ': £' + valor + 'M (' + pct + '%)';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+        console.log('✅ Gráfico 2: Bet365 criado');
+    }
+
+// ========================================
+// GRÁFICO 3: LINHA DO TEMPO (IGUAL AOS GRÁFICOS 1 e 2)
+// ========================================
+function criarGraficoLinhaTempo() {
+    console.log('📊 Criando gráfico 3: Linha do Tempo...');
+    
+    var canvas = document.getElementById('graficoLinhaTempo');
+    if (!canvas) {
+        console.error('❌ Canvas graficoLinhaTempo não encontrado!');
+        return;
+    }
+    
+    var ctx = canvas.getContext('2d');
+    
+    // DADOS FIXOS
+    var anos = ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'];
+    var empresas = [12, 25, 45, 80, 120, 180, 220, 250, 78];
+    var arrecadacao = [2.1, 3.8, 8.5, 14.2, 22.1, 28.5, 35.2, 42.8, 12.4];
+
+    if (window.meuGraficoLinhaTempo) {
+        window.meuGraficoLinhaTempo.destroy();
+    }
+
+    window.meuGraficoLinhaTempo = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: anos,
+            datasets: [
+                {
+                    label: 'Empresas Ativas',
+                    data: empresas,
+                    borderColor: '#7c3aed',
+                    backgroundColor: 'rgba(124,58,237,0.15)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.3,
+                    pointBackgroundColor: '#7c3aed',
+                    pointBorderColor: '#fff',
+                    pointBorderWidth: 2,
+                    pointRadius: 5,
+                    yAxisID: 'y'
+                },
+                {
+                    label: 'Arrecadação (R$ Bi)',
+                    data: arrecadacao,
+                    borderColor: '#ffd700',
+                    backgroundColor: 'rgba(255,215,0,0.12)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.3,
+                    pointBackgroundColor: '#ffd700',
+                    pointBorderColor: '#fff',
+                    pointBorderWidth: 2,
+                    pointRadius: 5,
+                    yAxisID: 'y1'
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: { color: 'rgba(255,255,255,0.6)', font: { size: 11 }, padding: 15, usePointStyle: true }
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(10,6,18,0.92)',
+                    titleColor: '#a78bfa',
+                    bodyColor: '#ffffff',
+                    borderColor: 'rgba(124,58,237,0.3)',
+                    borderWidth: 1,
+                    cornerRadius: 10,
+                    padding: 14,
+                    callbacks: {
+                        label: function(context) {
+                            var label = context.dataset.label || '';
+                            var value = context.parsed.y;
+                            if (context.datasetIndex === 0) return label + ': ' + value + ' empresas';
+                            return label + ': R$ ' + value.toFixed(1) + ' bilhões';
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: { color: 'rgba(255,255,255,0.06)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { size: 10 } }
+                },
+                y1: {
+                    position: 'right',
+                    beginAtZero: true,
+                    grid: { drawOnChartArea: false },
+                    ticks: {
+                        color: 'rgba(255,255,255,0.4)',
+                        font: { size: 10 },
+                        callback: function(v) { return 'R$ ' + v.toFixed(0) + ' Bi'; }
+                    }
+                },
+                x: {
+                    grid: { color: 'rgba(255,255,255,0.06)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { weight: '600' } }
+                }
+            }
+        }
+    });
+    console.log('✅ Gráfico 3: Linha do Tempo criado');
+}
+
+// ========================================
+// GRÁFICO 4: PERFIL DOS APOSTADORES (IGUAL AOS GRÁFICOS 1 e 2)
+// ========================================
+function criarGraficoPerfilApostadores() {
+    console.log('📊 Criando gráfico 4: Perfil dos Apostadores...');
+    
+    var canvas = document.getElementById('graficoPerfilApostadores');
+    if (!canvas) {
+        console.error('❌ Canvas graficoPerfilApostadores não encontrado!');
+        return;
+    }
+    
+    var ctx = canvas.getContext('2d');
+    
+    // DADOS FIXOS
+    var faixas = ['≤20', '21-30', '31-40', '41-50', '51-60', '>60'];
+    var quantidades = [2.8, 7.2, 5.5, 3.8, 2.5, 2.2];
+    var gastos = [100, 180, 350, 650, 1200, 3200];
+
+    if (window.meuGraficoPerfilApostadores) {
+        window.meuGraficoPerfilApostadores.destroy();
+    }
+
+    window.meuGraficoPerfilApostadores = new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: faixas,
+            datasets: [
+                {
+                    label: 'Quantidade (milhões)',
+                    data: quantidades,
+                    backgroundColor: 'rgba(124,58,237,0.75)',
+                    borderColor: '#7c3aed',
+                    borderWidth: 2,
+                    borderRadius: 6,
+                    barPercentage: 0.6
+                },
+                {
+                    label: 'Gasto Médio (R$)',
+                    data: gastos,
+                    backgroundColor: 'rgba(255,215,0,0.65)',
+                    borderColor: '#ffd700',
+                    borderWidth: 2,
+                    borderRadius: 6,
+                    barPercentage: 0.6
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: { color: 'rgba(255,255,255,0.6)', font: { size: 11 }, padding: 15, usePointStyle: true }
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(10,6,18,0.92)',
+                    titleColor: '#a78bfa',
+                    bodyColor: '#ffffff',
+                    borderColor: 'rgba(124,58,237,0.3)',
+                    borderWidth: 1,
+                    cornerRadius: 10,
+                    padding: 14,
+                    callbacks: {
+                        label: function(context) {
+                            var label = context.dataset.label || '';
+                            var value = context.parsed.y;
+                            if (context.datasetIndex === 0) return label + ': ' + value.toFixed(1) + ' milhões';
+                            return label + ': R$ ' + value.toFixed(0);
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: { color: 'rgba(255,255,255,0.06)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { size: 10 } }
+                },
+                x: {
+                    grid: { color: 'rgba(255,255,255,0.06)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { weight: '600' } }
+                }
+            }
+        }
+    });
+    console.log('✅ Gráfico 4: Perfil dos Apostadores criado');
+}
+
+// ========================================
+// GRÁFICO 5: LUCRO DAS CASAS (IGUAL AOS GRÁFICOS 1 e 2)
+// ========================================
+function criarGraficoLucroCasas() {
+    console.log('📊 Criando gráfico 5: Lucro das Casas...');
+    
+    var canvas = document.getElementById('graficoLucroCasas');
+    if (!canvas) {
+        console.error('❌ Canvas graficoLucroCasas não encontrado!');
+        return;
+    }
+    
+    var ctx = canvas.getContext('2d');
+    
+    // DADOS FIXOS
+    var casas = ['Bet365', 'Betano', 'Sportingbet', 'Superbet', 'Esportes da Sorte'];
+    var arrecadacao = [4100, 2200, 1800, 1500, 1200];
+    var lucro = [820, 440, 360, 300, 240];
+
+    if (window.meuGraficoLucroCasas) {
+        window.meuGraficoLucroCasas.destroy();
+    }
+
+    window.meuGraficoLucroCasas = new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: casas,
+            datasets: [
+                {
+                    label: 'Arrecadação (R$ Milhões)',
+                    data: arrecadacao,
+                    backgroundColor: 'rgba(124,58,237,0.8)',
+                    borderColor: '#7c3aed',
+                    borderWidth: 2,
+                    borderRadius: 6
+                },
+                {
+                    label: 'Lucro Estimado (R$ Milhões)',
+                    data: lucro,
+                    backgroundColor: 'rgba(255,215,0,0.6)',
+                    borderColor: '#ffd700',
+                    borderWidth: 2,
+                    borderRadius: 6
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: { color: 'rgba(255,255,255,0.6)', font: { size: 11 }, padding: 15, usePointStyle: true }
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(10,6,18,0.9)',
+                    titleColor: '#a78bfa',
+                    bodyColor: '#ffffff',
+                    borderColor: 'rgba(124,58,237,0.3)',
+                    borderWidth: 1,
+                    cornerRadius: 10,
+                    padding: 12,
+                    callbacks: {
+                        label: function(context) {
+                            return context.dataset.label + ': R$ ' + context.parsed.y.toFixed(0) + ' milhões';
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: { color: 'rgba(255,255,255,0.05)' },
+                    ticks: {
+                        color: 'rgba(255,255,255,0.4)',
+                        callback: function(v) { return 'R$ ' + v.toFixed(0) + 'M'; }
+                    }
+                },
+                x: {
+                    grid: { color: 'rgba(255,255,255,0.05)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { weight: '600' } }
+                }
+            }
+        }
+    });
+    console.log('✅ Gráfico 5: Lucro das Casas criado');
+}
+
+// ========================================
+// GRÁFICO 6: COMPARATIVO FINAL (IGUAL AOS GRÁFICOS 1 e 2)
+// ========================================
+function criarGraficoComparativoFinal() {
+    console.log('📊 Criando gráfico 6: Comparativo Final...');
+    
+    var canvas = document.getElementById('graficoComparativoFinal');
+    if (!canvas) {
+        console.error('❌ Canvas graficoComparativoFinal não encontrado!');
+        return;
+    }
+    
+    var ctx = canvas.getContext('2d');
+    
+    // DADOS FIXOS
+    var categorias = ['Bet365', 'Betano', 'População (ganhos)'];
+    var valores = [4100, 2200, 1500];
+
+    if (window.meuGraficoComparativoFinal) {
+        window.meuGraficoComparativoFinal.destroy();
+    }
+
+    window.meuGraficoComparativoFinal = new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: categorias,
+            datasets: [{
+                label: 'Valores (R$ Milhões)',
+                data: valores,
+                backgroundColor: ['rgba(124,58,237,0.8)', 'rgba(168,85,247,0.6)', 'rgba(255,215,0,0.6)'],
+                borderColor: ['#7c3aed', '#a855f7', '#ffd700'],
+                borderWidth: 2,
+                borderRadius: 8
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false },
+                tooltip: {
+                    backgroundColor: 'rgba(10,6,18,0.9)',
+                    titleColor: '#a78bfa',
+                    bodyColor: '#ffffff',
+                    borderColor: 'rgba(124,58,237,0.3)',
+                    borderWidth: 1,
+                    cornerRadius: 10,
+                    padding: 12,
+                    callbacks: {
+                        label: function(context) {
+                            return 'R$ ' + context.parsed.y.toFixed(0) + ' milhões';
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: { color: 'rgba(255,255,255,0.05)' },
+                    ticks: {
+                        color: 'rgba(255,255,255,0.4)',
+                        callback: function(v) { return 'R$ ' + v.toFixed(0) + 'M'; }
+                    }
+                },
+                x: {
+                    grid: { color: 'rgba(255,255,255,0.05)' },
+                    ticks: { color: 'rgba(255,255,255,0.4)', font: { weight: '600' } }
+                }
+            }
+        }
+    });
+    console.log('✅ Gráfico 6: Comparativo Final criado');
+}
+
+    // ========================================
+    // ATUALIZAR IMPACTOS
+    // ========================================
+    function atualizarImpactos(dados) {
+        var grid = document.getElementById('impactosGrid');
+        if (!grid) return;
+        
+        var valores = (dados && dados.arrecadacao && dados.arrecadacao.arrecadacao) || [701, 1031];
+        var crescimento = (dados && dados.arrecadacao && dados.arrecadacao.crescimento_percentual) || 47.08;
+        
+        grid.innerHTML = 
+            '<div class="impacto-item animate-in delay-1">' +
+                '<div class="numero">+' + crescimento.toFixed(2) + '%</div>' +
+                '<div class="label">Crescimento da arrecadação em 1 ano</div>' +
+            '</div>' +
+            '<div class="impacto-item animate-in delay-2">' +
+                '<div class="numero">R$ ' + (valores[1]/1000).toFixed(2) + ' Bi</div>' +
+                '<div class="label">Arrecadação em Fev/2026 (vs R$ ' + valores[0] + 'M em 2025)</div>' +
+            '</div>' +
+            '<div class="impacto-item animate-in delay-3">' +
+                '<div class="numero">R$ 145 Mi</div>' +
+                '<div class="label">Bloqueados na Operação Conto da Sorte</div>' +
+            '</div>' +
+            '<div class="impacto-item animate-in delay-4">' +
+                '<div class="numero">15+</div>' +
+                '<div class="label">Empresas autorizadas pela SPA</div>' +
+            '</div>';
+    }
+
+    // ========================================
+    // INICIALIZAR
+    // ========================================
+    async function init() {
+        console.log('🚀 Iniciando aplicação...');
+        
+        if (document.readyState === 'loading') {
+            await new Promise(function(resolve) {
+                document.addEventListener('DOMContentLoaded', resolve);
+            });
+        }
+        
+        console.log('📄 DOM carregado');
+        
+        setupNavegacao();
+        
+        var dados = await carregarDados();
+        console.log('📊 Dados recebidos:', dados);
+        
+        if (dados) {
+            atualizarImpactos(dados);
+        }
+        
+        setTimeout(function() {
+            console.log('🔄 Criando todos os 6 gráficos...');
+            
+            // GRÁFICOS 1 e 2: USAM DADOS DO SERVIDOR (com fallback)
+            criarGraficoArrecadacao(dados);
+            criarGraficoBet365(dados);
+            
+            // GRÁFICOS 3, 4, 5, 6: DADOS FIXOS
+            criarGraficoLinhaTempo();
+            criarGraficoPerfilApostadores();
+            criarGraficoLucroCasas();
+            criarGraficoComparativoFinal();
+            
+            console.log('✅ Todos os 6 gráficos criados!');
+        }, 1000);
+    }
+
+    // ========================================
+    // EXECUTA
+    // ========================================
+    init();
+</script>
+</body>
+</html>

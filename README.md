@@ -1,11 +1,18 @@
-# TrabalhoBetAnalise
-├── app.py                    # Servidor HTTP em Python
-├── templates/
-│   └── index.html            # Página principal (HTML + JavaScript)
-└── static/
-    └── style.css             # Estilos visuais (tema roxo escuro)
-├──README.md                  # Bloco de contextualização
-├──BET365 ANO 2025 LUCRO.pdf  # PDF contém tabela de lucros 
+    TrabalhoBetAnalise/
+└──Bet_Analise/
+│   └── static/
+│        └── style.css        # Estilos visuais (tema roxo escuro)
+│   └── templates/
+│        └── index.html       # Página principal (HTML + JavaScript)
+│   └──app.py                 # Servidor HTTP em Python
+│
+├──Protótipo&Wireframe/       # Cotém imagens da base do site e inspiração
+│   └──Html -> Body.PNG
+│   └──protótipo.PNG
+│
+├──BET365 ANO 2025 LUCRO.pdf  # Bloco de contextualização
+└──README.md                  # PDF contém tabela de lucros
+
 
 
 
@@ -40,7 +47,7 @@ Link oficial: [Balanço de Apostas de Quota Fixa - Ministério da Fazenda] (infe
 (https://igamingbusiness.com/finance/bet365-pivot-regulated-revenue-2024-loss/#:~:text=Bet365%20pivot%20to%20regulated%20markets%20causes%20group%20loss%20of%20%C2%A343%20million. , https://www.egr.global/intel/news/bet365-revenue-rises-9-but-pre-tax-profit-slides-44-on-investment-push/#:~:text=The%20financial%20report%20notes%20that%20bet365%20is,sustainable%20revenue%20streams%20in%20the%20coming%20years.%E2%80%9D)
 
         7.Como bets alteraram padrão de consumo das famílias brasileiras https://share.google/LpRwQlWTiZQtw3Lm3
-                8."Há algumas semanas, ganhou destaque a declaração do presidente da Associação Brasileira das Indústrias Exportadoras de Carnes (Abiec), Roberto Perosa, de que o consumidor está deixando de comer carne em razão das despesas com apostas.
+        8."Há algumas semanas, ganhou destaque a declaração do presidente da Associação Brasileira das Indústrias Exportadoras de Carnes (Abiec), Roberto Perosa, de que o consumidor está deixando de comer carne em razão das despesas com apostas.
 “Poderíamos estar expandindo o consumo, mas não estamos porque a pessoa está gastando dinheiro com outra coisa”, disse o executivo.
 Segundo dados consolidados pela Companhia Nacional de Abastecimento (Conab), o consumo médio de carne por habitante recuou de 35 kg em 2024 para 31,9 kg em 2025, o que corresponde a uma queda de 9%."
 (https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/agosto/no-primeiro-semestre-17-7-milhoes-de-brasileiros-realizaram-apostas-de-quota-fixa-e-ultrapassou-se-o-total-de-15 mil-sites-ilegais-bloqueados)
@@ -56,4 +63,3 @@ Mas não foram só as medidas de isolamento social. Uma série de fatores se com
 
     	11.Para 65% dos brasileiros, as Bets deveriam ser proibidas - 26/11/2024 - Opinião e sociedade - Datafolha 
 (https://share.google/krwYnvjHaG1Qu9HEu)
-
